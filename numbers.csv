@@ -7,8 +7,8 @@ S-002,Spatial,Building height coverage,0.2,%,Overture Maps,2026-11-27,VERIFIED,Z
 S-003,Spatial,PVGIS solar yield range,1795-1875,kWh/kWp/yr,EU JRC PVGIS v5.3,2026-11-27,VERIFIED,Ziad,"Mid 1,835; 4.4% spread across 7 Cairo districts"
 S-004,Spatial,Summer Landsat LST mean / cutoff,45.15 / 45.57,degC,USGS Landsat 8/9 C2 L2 (8 scenes),2025-2026,VERIFIED,Ziad,Std 1.28 C; 67th-pct relative hotspot cutoff
 S-005,Spatial,Thermal cell density,6.3,bldgs/100m cell,Landsat TIRS native 100m,2026-11-27,VERIFIED,Ziad,1.3 bldgs per 30m USGS resampled pixel
-S-006,Validation,Split-half LST Spearman rank corr.,TODO_RUN,rho,validate_lst.py (scenes 1-4 vs 5-8),2026-11-28,RUN_SCRIPT,Ziad,Run validate_lst.py in VS Code terminal (~20s)
-S-007,Validation,Satellite visual audit (n=50),TODO_CHECK,% match,validation_sample_50.csv on Esri Sat,2026-11-28,TODO_ENG,Nada/Daniel,Spot-check 50 random footprints on Satellite layer
+S-006,Validation,Split-half LST Spearman rank corr.,0.9547,rho,validation_results.json (scenes 1-4 vs 5-8),2026-11-28,VERIFIED,Ziad,Spearman rank correlation across 21135 buildings
+S-007,Validation,Satellite visual audit (n=50),TODO_CHECK,% match,validation_sample_50.csv and Google Maps satellite imagery,2026-11-28,TODO_ENG,Nada/Daniel,Nada samples 1–25; Daniel samples 26–50. Report YES / (YES + NO) and count unclear separately.
 R-001,Scenario,Class: Solar PV only (default),5357,buildings,"kpis.json (usable=40%, >=20 kWp)",2026-11-27,VERIFIED,Ziad,25.3% scenario output under default sliders
 R-002,Scenario,Class: Both / Priority (default),2502,buildings,"kpis.json (usable=40%, >=20 kWp)",2026-11-27,VERIFIED,Ziad,11.8% scenario output (large + top-third LST)
 R-003,Scenario,Class: Cool-roof only (default),4519,buildings,kpis.json (hot >=45.57 C),2026-11-27,VERIFIED,Ziad,21.4% scenario output (smaller + top-third LST)
