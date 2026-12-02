@@ -901,7 +901,7 @@
 
       const maxRoofKw = p._k;
       const loadMatchedKw = Math.max(2, Math.round(((monthlyKwh * 12) / pvYield) * 10) / 10);
-      const sizedKw = sizingMode === 'villa' ? Math.min(maxRoofKw, loadMatchedKw) : maxRoofKw;
+      const sizedKw = Math.min(maxRoofKw, loadMatchedKw);
 
       const monthlyGen = (sizedKw * pvYield) / 12;
       const netKwh = Math.max(0, monthlyKwh - monthlyGen);

@@ -61,5 +61,5 @@
 
 ## 8. Before Upload
 - Finish the video with team narration over the live prototype. Use Dusit Thani to explain the 330 kWp screening estimate. For a reproducible illustrative payback, select Building #4 in Single Villa / Meter mode with the default screening sliders, 1,200 kWh/month assumed use and 32,000 EGP/kWp installed cost. The model uses a 7.8 kWp system (25.0 kWp estimated roof capacity), with approximately 250,000 EGP upfront cost and 6.3 years simple payback.
-- Report thermal split-half Spearman ρ = 0.9547 as a stability check. The satellite footprint audit is a separate check. Nada reviews samples 1–25 and Daniel reviews 26–50. Report YES / (YES + NO) with the assessable sample size and unclear count once reviews are recorded.
+- Report thermal split-half Spearman ρ = 0.9547 as a stability check. The satellite footprint audit is a separate check. Report YES / (YES + NO) with the assessable sample size and unclear count once reviews are recorded.
 - Confirm video runtime and use the submission form from the organiser email.
